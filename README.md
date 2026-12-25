@@ -1,20 +1,11 @@
 # League of Legends Draft Coach
 
-![Backend Coverage](https://img.shields.io/badge/Backend_Coverage-100%25-brightgreen)
-![Frontend Coverage](https://img.shields.io/badge/Frontend_Coverage-100%25-brightgreen)
 [![CI](https://github.com/YoussefSamaan/LoL-Coach/actions/workflows/ci.yml/badge.svg)](https://github.com/YoussefSamaan/LoL-Coach/actions/workflows/ci.yml)
 [![Docker](https://github.com/YoussefSamaan/LoL-Coach/actions/workflows/docker.yml/badge.svg)](https://github.com/YoussefSamaan/LoL-Coach/actions/workflows/docker.yml)
 
+[View the project screenshots on my portfolio](https://youssefsamaan.netlify.app/projects#lol-coach)
 
-**LoL Coach** is an interactive **champ select assistant** that recommends champions for a target role based on the current draft state (allies, enemies, bans). It uses an **Additive Lift Model** to provide **explainable** recommendations (synergy/counter signals). 
-
-The system follows a complete ML product lifecycle:
-1.  **Ingestion**: Fetching raw match data via Riot API pipelines.
-2.  **Aggregation**: Offline processing to build lift statistics and counters.
-3.  **Inference**: Real-time scoring API serving the frontend.
-4.  **UI**: A polished, responsive interface for the end user.
-
-> **Target audience:** Players who want help drafting champions and learning *why* they should pick a champion.
+My friends and I often wondered who to pick against the other team. I built LoL Coach to rank champions for an open role and show how each pick fits our team and matches up against opponents.
 
 ---
 
@@ -60,7 +51,6 @@ cd LoL-Coach
 - **Explainable Scoring**: Breakdowns for "Synergy Lift" and "Counter Lift".
 - **League-themed UI**: Glassmorphism design, micro-animations, and responsive layout.
 - **ML Pipeline**: Automated ingestion, offline aggregation (Strategy Pattern), and real-time inference.
-- **Exceptional Quality**: **100% Backend** and **100% Frontend** test coverage.
 
 ---
 
@@ -243,7 +233,7 @@ LoL Coach/
 │   ├── hooks/              # Custom React Hooks
 │   ├── constants/          # App Constants
 │   ├── types/              # TypeScript Definitions
-│   └── tests/              # 100% Coverage Suite
+│   └── tests/              # Test suite
 ├── artifacts/              # Built ML artifacts used by the backend
 ├── data/                   # Raw, parsed, aggregate, and eval data
 ├── tests/                  # Integration tests
